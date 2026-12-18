@@ -1,6 +1,6 @@
 aiofiles==24.1.0
 annotated-types==0.7.0
-anyio==4.9.0
+anyio @ https://patch.socket.dev/patch/pypi/anyio/4.9.0/7304cdf9-5a5c-4a1c-98e6-c2256745523b/9c174d23-0946-41ef-9621-05c97d763c28/anyio-4.9.0-py3-none-any.whl#sha256=08119c9ee4573a4de20cc84d77714c9285bd5178ec44729c45c2a2074acfeb33
 asttokens==3.0.0
 certifi==2025.1.31
 charset-normalizer==3.4.1
@@ -16,7 +16,7 @@ fsspec==2025.3.2
 gradio==5.25.2
 gradio_client==1.8.0
 groovy==0.1.2
-h11==0.14.0
+h11 @ https://patch.socket.dev/patch/pypi/h11/0.14.0/29bcf9b6-1ab3-498d-9a49-23f06adcd600/93c32d7c-2601-4c8d-93b0-a2bae553145b/h11-0.14.0-py3-none-any.whl#sha256=fd68e04691a210558a951bd4b7037125f12620baad9c678e08194f494501c964
 httpcore==1.0.8
 httpx==0.28.1
 huggingface-hub==0.30.2
